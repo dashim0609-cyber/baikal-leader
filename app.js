@@ -1,0 +1,2 @@
+﻿document.querySelectorAll('[data-format]').forEach(link => link.addEventListener('click', () => { document.getElementById('format').value = link.dataset.format; }));
+document.getElementById('booking-form').addEventListener('submit', event => { event.preventDefault(); const format = document.getElementById('format').value; const time = document.getElementById('time').value; document.getElementById('booking-status').textContent = `Вы выбрали: ${format}, ${time}. Это демонстрация — запись не создана. Реальное расписание появится после подключения Mobifitness.`; });
